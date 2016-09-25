@@ -1,5 +1,3 @@
-# Recommended Steps for Merging Starter into Existing Project
-
 ### 1. Create a new branch
 ```
 git branch merge-with-starter  
