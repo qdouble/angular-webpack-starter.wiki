@@ -47,7 +47,7 @@ git add .gitignore  
 delete node_modules folder and then run `npm install`
 
 ### 10. Test application and fix issues
-Try to run app in different modes (development/production, JIT, AOT, Universal)), run tests and resolve any issues. 
+Try to run app in different modes (development/production, JIT, AOT, Universal*)), run tests and resolve any issues. 
 
 ### 11. Cleanup and remove any files that are no longer needed and rerun tests
 
