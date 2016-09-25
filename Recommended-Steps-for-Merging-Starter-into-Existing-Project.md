@@ -45,7 +45,7 @@ git add .gitignore  
 ### 9. Clear and install packages
 delete node_modules folder and then run `npm install`
 
-### 10. Examine app for conflicts
+### 10. Test application and fix issues
 Try to run app in different modes (development/production, JIT, AOT, Universal)), run tests and resolve any issues. 
 
 ### 11. Cleanup and remove any files that are no longer needed and rerun tests
