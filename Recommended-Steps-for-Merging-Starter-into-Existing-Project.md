@@ -51,7 +51,7 @@ Try to run app in different modes (development/production, JIT, AOT, Universal))
 
 ### 11. Cleanup and remove any files that are no longer needed and rerun tests
 
-### 12. Save changes and commit.
+### 12. Save changes and commit
 ```
 git add *  
 git commit
