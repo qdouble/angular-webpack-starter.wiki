@@ -35,7 +35,8 @@ Files from starter will be within
 
 You generally want to copy the stuff that you want to keep from the HEAD section and paste it into the starter/master section and then delete the HEAD section. Keep or move entries that you want to keep, delete stuff that’s not needed and save changes.
 
-### 7. Make sure to move main application declarations, imports, and providers to  APP_DECLARATIONS, APP_IMPORTS and APP_PROVIDERS files in src/app folder.
+### 7. Set main app module imports
+Make sure to move main app module declarations, imports, and providers to  APP_DECLARATIONS, APP_IMPORTS and APP_PROVIDERS files in `src/app` folder. Also make sure your main app component is declared and bootstrapped in `src/app/app.module` file. Also make sure your main app components selector matches the one in `src/index.html`
 
 ### 8. Stage the files you have fixed
 ```
