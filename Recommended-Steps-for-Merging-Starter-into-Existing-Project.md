@@ -21,7 +21,7 @@ git merge starter/master
 git add *  
 git add .gitignore
 ```
-### 6. Carefully examine merged files for conflicts.
+### 6. Carefully examine merged files for conflicts
 Original files will be under
 ```
  <<<<<<< HEAD
@@ -35,7 +35,7 @@ Files from starter will be within
 
 You generally want to copy the stuff that you want to keep from the HEAD section and paste it into the starter/master section and then delete the HEAD section. Keep or move entries that you want to keep, delete stuff that’s not needed and save changes.
 
-### 7. Make sure to move main application declarations, imports, providers and to  APP_DECLARATIONS, APP_IMPORTS and APP_PROVIDERS files in src/app
+### 7. Make sure to move main application declarations, imports, and providers to  APP_DECLARATIONS, APP_IMPORTS and APP_PROVIDERS files in src/app folder.
 
 ### 8. Stage the files you have fixed
 ```
@@ -45,9 +45,10 @@ git add .gitignore  
 ### 9. Clear and install packages
 delete node_modules folder and then run `npm install`
 
-### 10. Examine app for conflicts. Try to run app in different modes (development/production, JIT, AOT, Universal)), run tests and resolve any issues. 
+### 10. Examine app for conflicts
+Try to run app in different modes (development/production, JIT, AOT, Universal)), run tests and resolve any issues. 
 
-### 11. Cleanup and remove any files that are no longer needed.
+### 11. Cleanup and remove any files that are no longer needed and rerun tests
 
 ### 12. Save changes and commit.
 ```
@@ -57,7 +58,17 @@ git commit
 ```
 
 ### 13. Merge your updated app into master or send pull request
+To merge:
+```
+git checkout master
+git merge merge-with-starter
+```
+To send pull request, push branch:
+```
+git push https://github.com/USERNAME/PROJECT_NAME merge-with-starter
+```
+Then make pull request on GitHub client application or directly on GitHub website
 
-### 14. Enjoy your updated app 😄 .
+### 14. Enjoy your updated app 😄 
 
 *If you’re using Universal and have routes with html5pushstate, be sure to add the main routes for Universal to use in the ‘src/server.routes’ file.
