@@ -1,7 +1,6 @@
 ### 1. Create a new branch
 ```
-git branch merge-with-starter  
-git checkout merge-with-starter
+git checkout -b merge-with-starter
 ```
 ### 2. Add this starter as a remote source
 ```
