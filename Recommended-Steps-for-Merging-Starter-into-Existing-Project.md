@@ -12,7 +12,7 @@ git fetch starter
 ```
 ### 4. Merge with starter project
 ```
-git merge starter/master
+git merge starter/master --allow-unrelated-histories
 ```
 
 ### 5. Add files that can’t be accessed
